@@ -9,7 +9,7 @@ Requirements:
 
 Run it with `:Flappy`.
 
-Keys: `<Space>` / `<Up>` / `<CR>` / `k` flap, `q` quit. Every other key is disabled (including `:`), so the game can't be paused.
+By default, press `<Space>` / `<Up>` / `<CR>` / `k` to flap and `q` to quit. Every other letter, digit, punctuation and arrow key does nothing (including `:`), so there's no way to pause from inside the game.
 
 ## Options
 
